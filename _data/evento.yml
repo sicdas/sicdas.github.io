@@ -21,7 +21,7 @@ sede: la FISI - UNMSM, Lima
 
 # Enlaces. Déjelos vacíos ("") hasta tenerlos; la página se adapta sola.
 inscripcion_url: "https://forms.gle/Q9mCtFJM7zn94uqY7"        # formulario de inscripción (Google Forms)
-certificado_url: ""        # formulario de registro para certificado
+certificado_url: "https://forms.gle/NruSxSyR1F9NL9BB9"        # formulario de registro para certificado
 meet_url: ""               # enlace de Google Meet / Zoom
 youtube_url: ""            # transmisión en YouTube
 programa_pdf: ""           # p. ej. assets/2026/programa/PROGRAMA-VII-SICDAS.pdf

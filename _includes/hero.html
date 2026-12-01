@@ -50,10 +50,10 @@
 {%- else %}
 <a href="#contacto" class="ghost glow t-btn" style="display:inline-flex;align-items:center;height:50px;padding:0 30px;border:2px solid var(--acento);background:var(--acento);color:#0C1633;text-decoration:none">INSCRIPCIONES PRÓXIMAMENTE</a>
 {%- endif %}
-{%- if ev.certificado_url != "" %}
-<a href="{{ ev.certificado_url }}" target="_blank" rel="noopener" class="ghost t-btn" style="display:inline-flex;align-items:center;height:50px;padding:0 30px;border:2px solid #FFFFFF;color:#FFFFFF;text-decoration:none">REGISTRO PARA CERTIFICADO</a>
-{%- endif %}
 <a href="#programa" class="ghost t-btn" style="display:inline-flex;align-items:center;height:50px;padding:0 30px;border:2px solid #FFFFFF;color:#FFFFFF;text-decoration:none">VER PROGRAMA</a>
+{%- if ev.certificado_url != "" %}
+<a href="{{ ev.certificado_url }}" target="_blank" rel="noopener" class="ghost t-btn" style="display:inline-flex;align-items:center;height:50px;padding:0 30px;border:2px solid #FFFFFF;color:#FFFFFF;text-decoration:none">REGISTRO CERTIFICADO</a>
+{%- endif %}
 </div>
 </div>
 </section>
