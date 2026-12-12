@@ -221,3 +221,9 @@ dialog.pmodal .pm-bio{font-family:var(--font-sans);font-size:1rem}
 .paleta-colores{display:grid;grid-template-columns:repeat(4,28px);gap:8px}
 .paleta-color{width:28px;height:28px;border:2px solid transparent;border-radius:50%;cursor:pointer;padding:0}
 .paleta-color[aria-pressed="true"]{border-color:#FFFFFF;box-shadow:0 0 0 2px #0C1633 inset}
+/* Sobre el evento: afiche a la izquierda del texto */
+.sobre-grid{display:flex;flex-direction:column;align-items:center;gap:28px;max-width:1080px;width:100%}
+.sobre-texto{display:flex;flex-direction:column;align-items:center;gap:18px}
+.sobre-afiche{display:block;width:100%;max-width:340px;flex:0 0 auto}
+.sobre-afiche img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 10px 30px rgba(20,40,70,.18)}
+@media (min-width:900px){.sobre-grid.has-afiche{flex-direction:row;align-items:center;gap:48px}.has-afiche .sobre-texto{align-items:flex-start;text-align:left}}

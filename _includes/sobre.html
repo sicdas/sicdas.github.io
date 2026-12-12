@@ -4,6 +4,11 @@
 <span class="t-eyebrow">01 / Sobre el evento</span>
 <h2 class="t-h2">Sobre el <em>{{ ev.edicion }} {{ ev.sigla }}.</em></h2>
 <span aria-hidden="true" style="width:150px;height:3px;background:var(--acento);margin-top:4px"></span>
+<div class="sobre-grid{% if ev.afiche and ev.afiche != '' %} has-afiche{% endif %}">
+{%- if ev.afiche and ev.afiche != '' %}
+<a class="sobre-afiche" href="{{ ev.afiche | relative_url }}" target="_blank" rel="noopener"><img src="{{ ev.afiche | relative_url }}" alt="Afiche del {{ ev.edicion }} {{ ev.sigla }}" width="1118" height="1600" loading="lazy"></a>
+{%- endif %}
+<div class="sobre-texto">
 {%- for parrafo in ev.sobre %}
 {%- if forloop.first %}
 <p class="t-lead" style="max-width:720px;color:#33475E">{{ parrafo }}</p>
@@ -11,6 +16,8 @@
 <p class="t-body" style="max-width:640px;color:#4A5B70">{{ parrafo }}</p>
 {%- endif %}
 {%- endfor %}
+</div>
+</div>
 
 <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:44px;margin-top:10px">
 {%- for c in ev.cifras %}

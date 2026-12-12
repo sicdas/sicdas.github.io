@@ -26,6 +26,9 @@ meet_url: ""               # enlace de Google Meet / Zoom
 youtube_url: ""            # transmisión en YouTube
 programa_pdf: ""           # p. ej. assets/2026/programa/PROGRAMA-VII-SICDAS.pdf
 
+# Afiche que se muestra a la izquierda del texto "Sobre el evento" ("" para ocultarlo)
+afiche: assets/2026/images/afiche-2026.jpeg
+
 # Textos de la sección "Sobre el evento"
 sobre:
   - >-
