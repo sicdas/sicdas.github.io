@@ -56,7 +56,3 @@ Abra `http://localhost:4000`.
 ## Publicar
 
 Suba los cambios a la rama `main`. GitHub Pages compila el sitio automáticamente.
-
-## Créditos
-
-Diseño adaptado de la plantilla del sitio de la Semana de la Computación (EPCC-UNSA).
