@@ -16,92 +16,172 @@
 # Si "foto" está vacío se usa la imagen genérica. Si "bio" está vacío se muestra
 # "Biografía por confirmar".
 
-- id: ponente-1
-  nombre: Ponente por confirmar
-  cargo: Conferencista
-  institucion: Institución por confirmar
-  area: Big Data Analytics
+- id: sergio-serra
+  nombre: Dr. Sergio Serra
+  cargo: "Investigador de Productividad CNPq DT&I"
+  institucion: "PPGI/UFRJ, PPGIHD/UFRRJ y DECOMP/UFRRJ, Brasil"
+  area: Brasil
   foto: ""
   linkedin: ""
-  tema: "Conferencia: Big Data Analytics (tema por confirmar)"
+  tema: "Los datos como combustible de la inteligencia artificial"
   bio: []
 
-- id: ponente-2
-  nombre: Ponente por confirmar
-  cargo: Conferencista
-  institucion: Institución por confirmar
-  area: Machine Learning
+- id: freddy-garcia
+  nombre: Ing. Freddy García Guerra
+  cargo: "Máster en Informática, cofundador de BPSConnect (Barcelona)"
+  institucion: "Doctorando en el programa IMEIO (UCM/UPM), España"
+  area: España
   foto: ""
   linkedin: ""
-  tema: "Conferencia: Machine Learning (tema por confirmar)"
+  tema: "De la predicción a la fiabilidad: cuantificación de incertidumbre en modelos de machine learning aplicados a salud"
   bio: []
 
-- id: ponente-3
-  nombre: Ponente por confirmar
-  cargo: Conferencista
-  institucion: Institución por confirmar
-  area: Data Mining
+- id: loveleen-gaur
+  nombre: PhD. Loveleen Gaur
+  cargo: "Professor of Practice"
+  institucion: "Golden Gate University Worldwide, EE.UU."
+  area: EE.UU.
   foto: ""
   linkedin: ""
-  tema: "Conferencia: Data Mining (tema por confirmar)"
+  tema: "Deepfakes: Cases and challenges"
   bio: []
 
-- id: ponente-4
-  nombre: Ponente por confirmar
-  cargo: Conferencista
-  institucion: Institución por confirmar
-  area: Business Intelligence
+- id: celia-martin
+  nombre: Ing. Celia Martín Cubillo
+  cargo: "Ingeniera clínica en el Hospital Universitario La Paz"
+  institucion: "Investigadora de la Universidad Complutense de Madrid, España"
+  area: España
   foto: ""
   linkedin: ""
-  tema: "Conferencia: Business Intelligence (tema por confirmar)"
+  tema: "Más allá de la consulta: telemedicina para el seguimiento de pacientes crónicos"
   bio: []
 
-- id: ponente-5
-  nombre: Ponente por confirmar
-  cargo: Conferencista
-  institucion: Institución por confirmar
-  area: Data Science
+- id: christian-esposito
+  nombre: Dr. Christian Esposito
+  cargo: "Profesor asociado del Departamento de Informática"
+  institucion: "Universidad de Salerno, Italia"
+  area: Italia
   foto: ""
   linkedin: ""
-  tema: "Conferencia: Data Science (tema por confirmar)"
+  tema: "El papel de los grandes modelos de lenguaje en la creación de software más seguro"
   bio: []
 
-- id: ponente-6
-  nombre: Ponente por confirmar
-  cargo: Conferencista
-  institucion: Institución por confirmar
-  area: Open Data
+- id: luis-castillo
+  nombre: Dr. Luis Fernando Castillo
+  cargo: "Director del programa de Doctorado en IA"
+  institucion: "Universidad de Caldas, Colombia"
+  area: Colombia
   foto: ""
   linkedin: ""
-  tema: "Conferencia: Open Data (tema por confirmar)"
+  tema: "Los agentes y LLMs en la ciencia de datos"
   bio: []
 
-- id: ponente-7
-  nombre: Ponente por confirmar
-  cargo: Conferencista
-  institucion: Institución por confirmar
-  area: Gobierno de Datos
+- id: heileen-goodson
+  nombre: Dra. Heileen Goodson
+  cargo: "CAIO (Chief Artificial Intelligence Officer)"
+  institucion: "Chile"
+  area: Chile
   foto: ""
   linkedin: ""
-  tema: "Conferencia: Gobierno de Datos (tema por confirmar)"
+  tema: "Desarrollo de software con IA en el contexto de big data"
   bio: []
 
-- id: ponente-8
-  nombre: Ponente por confirmar
-  cargo: Conferencista
-  institucion: Institución por confirmar
-  area: Deep Learning
+- id: manuel-haro
+  nombre: Dr. Manuel Haro Marquez
+  cargo: "Presidente y fundador de DEDICA Foundation"
+  institucion: "Docente de la Universidad Autónoma de Zacatecas, México"
+  area: México
   foto: ""
   linkedin: ""
-  tema: "Conferencia: Deep Learning (tema por confirmar)"
+  tema: "Stat Suite y los estándares globales en proyectos para las ciudades"
   bio: []
 
-- id: ponente-9
-  nombre: Ponente por confirmar
-  cargo: Conferencia magistral
-  institucion: Institución por confirmar
-  area: Ciencia de Datos y Sociedad
+- id: jimmy-cortes
+  nombre: Dr. Jimmy Alexander Cortes
+  cargo: "Docente"
+  institucion: "Universidad Tecnológica de Pereira, Colombia"
+  area: Colombia
   foto: ""
   linkedin: ""
-  tema: "Conferencia: Ciencia de Datos y Sociedad (tema por confirmar)"
+  tema: "Democratización del aprendizaje de máquina mediante entornos visuales"
+  bio: []
+
+- id: stalin-arciniegas
+  nombre: Dr. Stalin Marcelo Arciniegas Aguirre
+  cargo: "Docente"
+  institucion: "Pontificia Universidad Católica del Ecuador"
+  area: Ecuador
+  foto: ""
+  linkedin: ""
+  tema: "Data Science bajo restricciones extremas: TinyML y Edge Analytics en el mundo real"
+  bio: []
+
+- id: av-kalpana
+  nombre: Dra. A. V. Kalpana
+  cargo: "Professor, Department of Data Science and Business Systems"
+  institucion: "Faculty of Engineering & Technology, SRM, India"
+  area: India
+  foto: ""
+  linkedin: ""
+  tema: "Precision Irrigation and Drought Prediction via Satellite Data"
+  bio: []
+
+- id: ciro-rodriguez
+  nombre: Dr. Ciro Rodriguez Rodriguez
+  cargo: "Director de la UPG-FISI, miembro del GI-ITDATA e investigador RENACYT"
+  institucion: "UNMSM, Perú"
+  area: Perú
+  foto: ""
+  linkedin: ""
+  tema: "Deep Tech e investigación en la era de la superinteligencia"
+  bio: []
+
+- id: moises-mescua
+  nombre: Dr. Moises Mescua
+  cargo: "Senior IT Consultant"
+  institucion: "BUNGE Global Agribusiness Solutions, EE.UU. y Canadá"
+  area: Canadá
+  foto: ""
+  linkedin: ""
+  tema: "AI Trends - Causal AI, Reinforcement Learning, and DeepSeek Models"
+  bio: []
+
+- id: edwin-acuna
+  nombre: Dr. Edwin Gerardo Acuña
+  cargo: "Docente de la Escuela de Ingeniería Informática"
+  institucion: "ULACIT, Costa Rica"
+  area: Costa Rica
+  foto: ""
+  linkedin: ""
+  tema: "Inteligencia artificial explicable y ciencia de datos aplicada a la toma de decisiones estratégicas"
+  bio: []
+
+- id: filomen-incahuanaco
+  nombre: Dr. Filomen Incahuanaco
+  cargo: "Doctor en Ciencias por el ICMC-USP (Brasil), docente de la UPG-FISI"
+  institucion: "UNMSM, Perú"
+  area: Perú
+  foto: ""
+  linkedin: ""
+  tema: "Municipal Solid Waste Data Modeling in Peru: Predictive Insights from Climatic Anomalies and Spatial Infrastructures"
+  bio: []
+
+- id: jorge-vargas
+  nombre: Dr. Jorge Vargas
+  cargo: "Profesor"
+  institucion: "Universidad Tecnológica de Honduras"
+  area: Honduras
+  foto: ""
+  linkedin: ""
+  tema: "Ciencia de datos para la automatización industrial con agentes de IA"
+  bio: []
+
+- id: jorge-zavaleta
+  nombre: Dr. Jorge Zavaleta
+  cargo: "Investigador posdoctoral CNPq, Departamento de Ciencias Ambientales"
+  institucion: "UFRRJ, Brasil"
+  area: Brasil
+  foto: ""
+  linkedin: ""
+  tema: "Técnicas de visión computacional para la agricultura digital: fundamentos, métodos y aplicaciones prácticas"
   bio: []
