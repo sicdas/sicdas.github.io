@@ -21,7 +21,7 @@
   cargo: "Investigador de Productividad CNPq DT&I"
   institucion: "PPGI/UFRJ, PPGIHD/UFRRJ y DECOMP/UFRRJ, Brasil"
   area: Brasil
-  foto: ""
+  foto: assets/2026/images/ponentes/sergio-serra.jpg
   linkedin: ""
   tema: "Los datos como combustible de la inteligencia artificial"
   bio: []
@@ -31,7 +31,7 @@
   cargo: "Máster en Informática, cofundador de BPSConnect (Barcelona)"
   institucion: "Doctorando en el programa IMEIO (UCM/UPM), España"
   area: España
-  foto: ""
+  foto: assets/2026/images/ponentes/freddy-garcia.jpg
   linkedin: ""
   tema: "De la predicción a la fiabilidad: cuantificación de incertidumbre en modelos de machine learning aplicados a salud"
   bio: []
@@ -41,7 +41,7 @@
   cargo: "Professor of Practice"
   institucion: "Golden Gate University Worldwide, EE.UU."
   area: EE.UU.
-  foto: ""
+  foto: assets/2026/images/ponentes/loveleen-gaur.jpg
   linkedin: ""
   tema: "Deepfakes: Cases and challenges"
   bio: []
@@ -51,7 +51,7 @@
   cargo: "Ingeniera clínica en el Hospital Universitario La Paz"
   institucion: "Investigadora de la Universidad Complutense de Madrid, España"
   area: España
-  foto: ""
+  foto: assets/2026/images/ponentes/celia-martin.jpg
   linkedin: ""
   tema: "Más allá de la consulta: telemedicina para el seguimiento de pacientes crónicos"
   bio: []
@@ -61,7 +61,7 @@
   cargo: "Profesor asociado del Departamento de Informática"
   institucion: "Universidad de Salerno, Italia"
   area: Italia
-  foto: ""
+  foto: assets/2026/images/ponentes/christian-esposito.jpg
   linkedin: ""
   tema: "El papel de los grandes modelos de lenguaje en la creación de software más seguro"
   bio: []
@@ -71,7 +71,7 @@
   cargo: "Director del programa de Doctorado en IA"
   institucion: "Universidad de Caldas, Colombia"
   area: Colombia
-  foto: ""
+  foto: assets/2026/images/ponentes/luis-castillo.jpg
   linkedin: ""
   tema: "Los agentes y LLMs en la ciencia de datos"
   bio: []
@@ -81,7 +81,7 @@
   cargo: "CAIO (Chief Artificial Intelligence Officer)"
   institucion: "Chile"
   area: Chile
-  foto: ""
+  foto: assets/2026/images/ponentes/heileen-goodson.jpg
   linkedin: ""
   tema: "Desarrollo de software con IA en el contexto de big data"
   bio: []
@@ -91,7 +91,7 @@
   cargo: "Presidente y fundador de DEDICA Foundation"
   institucion: "Docente de la Universidad Autónoma de Zacatecas, México"
   area: México
-  foto: ""
+  foto: assets/2026/images/ponentes/manuel-haro.jpg
   linkedin: ""
   tema: "Stat Suite y los estándares globales en proyectos para las ciudades"
   bio: []
@@ -101,7 +101,7 @@
   cargo: "Docente"
   institucion: "Universidad Tecnológica de Pereira, Colombia"
   area: Colombia
-  foto: ""
+  foto: assets/2026/images/ponentes/jimmy-cortes.jpg
   linkedin: ""
   tema: "Democratización del aprendizaje de máquina mediante entornos visuales"
   bio: []
@@ -111,7 +111,7 @@
   cargo: "Docente"
   institucion: "Pontificia Universidad Católica del Ecuador"
   area: Ecuador
-  foto: ""
+  foto: assets/2026/images/ponentes/stalin-arciniegas.jpg
   linkedin: ""
   tema: "Data Science bajo restricciones extremas: TinyML y Edge Analytics en el mundo real"
   bio: []
@@ -121,7 +121,7 @@
   cargo: "Professor, Department of Data Science and Business Systems"
   institucion: "Faculty of Engineering & Technology, SRM, India"
   area: India
-  foto: ""
+  foto: assets/2026/images/ponentes/av-kalpana.jpg
   linkedin: ""
   tema: "Precision Irrigation and Drought Prediction via Satellite Data"
   bio: []
@@ -131,7 +131,7 @@
   cargo: "Director de la UPG-FISI, miembro del GI-ITDATA e investigador RENACYT"
   institucion: "UNMSM, Perú"
   area: Perú
-  foto: ""
+  foto: assets/2026/images/ponentes/ciro-rodriguez.jpg
   linkedin: ""
   tema: "Deep Tech e investigación en la era de la superinteligencia"
   bio: []
@@ -141,7 +141,7 @@
   cargo: "Senior IT Consultant"
   institucion: "BUNGE Global Agribusiness Solutions, EE.UU. y Canadá"
   area: Canadá
-  foto: ""
+  foto: assets/2026/images/ponentes/moises-mescua.jpg
   linkedin: ""
   tema: "AI Trends - Causal AI, Reinforcement Learning, and DeepSeek Models"
   bio: []
@@ -151,7 +151,7 @@
   cargo: "Docente de la Escuela de Ingeniería Informática"
   institucion: "ULACIT, Costa Rica"
   area: Costa Rica
-  foto: ""
+  foto: assets/2026/images/ponentes/edwin-acuna.jpg
   linkedin: ""
   tema: "Inteligencia artificial explicable y ciencia de datos aplicada a la toma de decisiones estratégicas"
   bio: []
@@ -161,7 +161,7 @@
   cargo: "Doctor en Ciencias por el ICMC-USP (Brasil), docente de la UPG-FISI"
   institucion: "UNMSM, Perú"
   area: Perú
-  foto: ""
+  foto: assets/2026/images/ponentes/filomen-incahuanaco.jpg
   linkedin: ""
   tema: "Municipal Solid Waste Data Modeling in Peru: Predictive Insights from Climatic Anomalies and Spatial Infrastructures"
   bio: []
@@ -171,7 +171,7 @@
   cargo: "Profesor"
   institucion: "Universidad Tecnológica de Honduras"
   area: Honduras
-  foto: ""
+  foto: assets/2026/images/ponentes/jorge-vargas.jpg
   linkedin: ""
   tema: "Ciencia de datos para la automatización industrial con agentes de IA"
   bio: []
@@ -181,7 +181,7 @@
   cargo: "Investigador posdoctoral CNPq, Departamento de Ciencias Ambientales"
   institucion: "UFRRJ, Brasil"
   area: Brasil
-  foto: ""
+  foto: assets/2026/images/ponentes/jorge-zavaleta.jpg
   linkedin: ""
   tema: "Técnicas de visión computacional para la agricultura digital: fundamentos, métodos y aplicaciones prácticas"
   bio: []
