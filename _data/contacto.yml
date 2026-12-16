@@ -6,6 +6,7 @@ intro: >-
   Escríbenos y el comité organizador te responderá.
 coordinador: Prof. Ulises Román C.
 cargo: COORDINADOR ITDATA
+foto: assets/2026/images/ponentes/ulises-roman.jpg   # vacío ("") = sin foto
 # Correo y teléfono se muestran como imágenes para evitar el spam
 # (los robots no pueden leer el texto). Para cambiarlos, ejecute:
 #   python3 _scripts/texto-a-imagen.py "nuevo@correo.pe" "+51 999 999 999"

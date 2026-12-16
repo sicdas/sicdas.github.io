@@ -194,6 +194,8 @@ dialog.pmodal .pm-bio{font-family:var(--font-sans);font-size:1rem}
 .info-val a{color:#A9B6C4;text-decoration:none;border-bottom:1px solid #2A3A60}
 .dato-img{display:block;width:auto;max-width:100%;user-select:none}
 .info-val .dato-img{margin:3px 0}
+.info-val.con-foto{display:flex;align-items:center;gap:18px}
+.contacto-foto{flex:none;width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid var(--acento)}
 .info-val a:hover{color:#FFFFFF;border-bottom-color:var(--acento)}
 .t-h2 em.accent{color:var(--acento)}
 .edchip-dark{border-color:#2A3A60;color:#FFFFFF}
