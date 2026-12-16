@@ -29,4 +29,4 @@
     - { bloque: NOCHE, inicio: "20:30", fin: "21:05", tipo: evento, ponente: filomen-incahuanaco }
     - { bloque: NOCHE, inicio: "21:05", fin: "21:40", tipo: evento, ponente: jorge-vargas }
     - { bloque: NOCHE, inicio: "21:40", fin: "22:10", tipo: evento, ponente: jorge-zavaleta }
-    - { bloque: NOCHE, inicio: "22:10", fin: "22:15", tipo: evento, titulo: Resumen y palabras de cierre, detalle: "Mg. Ulises Román Concha · Coordinador del GI-ITDATA y docente de la FISI - UNMSM", logo: assets/2026/images/logo-itdata.jpeg }
+    - { bloque: NOCHE, inicio: "22:10", fin: "22:15", tipo: evento, titulo: Resumen y palabras de cierre, detalle: "Mg. Ulises Román Concha · Coordinador del GI-ITDATA y docente de la FISI - UNMSM", ponente: ulises-roman }
