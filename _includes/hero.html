@@ -31,7 +31,7 @@
 <div style="position:relative;z-index:5;flex-grow:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px;padding:32px 16px 150px;text-align:center">
 <div class="rise d1" style="display:flex;flex-direction:column;align-items:center;gap:14px">
 <span class="t-kicker" style="color:var(--acento)">Edición {{ ev.edicion }} · {{ ev.anio }}</span>
-<h1 class="t-h1"><span style="font-weight:300;color:var(--acento)">&lt;</span>{{ ev.sigla }}<span style="font-weight:300;color:var(--acento)">/&gt;</span><span class="caret" aria-hidden="true"></span></h1>
+<h1 class="t-h1" style="position:relative"><span style="font-weight:300;color:var(--acento)">&lt;</span>{{ ev.sigla }}<span style="font-weight:300;color:var(--acento)">/&gt;</span><span class="caret" aria-hidden="true"></span><svg class="santa-hat" viewBox="0 0 120 100" aria-hidden="true" focusable="false"><path d="M18 78 C24 40 48 12 80 10 C98 9 108 22 104 40 C100 30 90 26 82 30 C70 38 66 58 64 78 Z" fill="#D62828"/><path d="M64 78 C66 58 70 38 82 30 C76 42 74 60 75 78 Z" fill="#A4161A"/><circle cx="104" cy="44" r="11" fill="#FFFFFF"/><rect x="8" y="72" width="80" height="20" rx="10" fill="#FFFFFF"/></svg></h1>
 <span class="t-tagline" style="max-width:760px;color:#FFFFFF">{{ ev.nombre }}</span>
 <span class="t-date" style="color:#C9D5E3">{{ ev.dia_semana }} {{ ev.fecha_texto }} · {{ ev.hora_inicio }} – {{ ev.hora_fin }} · {{ ev.ciudad }}</span>
 <span class="t-label" style="color:#FFFFFF">Modalidad {{ ev.modalidad }} · Organizan ITDATA · FISI · UNMSM</span>
@@ -59,6 +59,7 @@
 <a href="https://us06web.zoom.us/j/83092304307?pwd=ajT34pOV9tVSJGb3qK8uUhi0SPbDMe.1" target="_blank" rel="noopener" class="ghost t-btn fw-btn" style="display:inline-flex;align-items:center;height:50px;padding:0 30px;border:2px solid #FFFFFF;color:#FFFFFF;text-decoration:none">LINK DE LA CONFERENCIA</a></span>
 <style>
 .fw-wrap{position:relative;display:inline-flex}
+.santa-hat{position:absolute;top:-.42em;right:-.12em;width:.62em;height:auto;transform:rotate(18deg);pointer-events:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
 .fw-canvas{position:absolute;left:-140px;right:-140px;top:-200px;bottom:-30px;width:calc(100% + 280px);height:calc(100% + 230px);pointer-events:none;z-index:0}
 .fw-btn{position:relative;z-index:1;animation:fw-pulse 2.4s ease-in-out infinite}
 @keyframes fw-pulse{0%,100%{box-shadow:0 0 0 rgba(255,215,0,0)}50%{box-shadow:0 0 22px rgba(255,215,0,.55)}}
